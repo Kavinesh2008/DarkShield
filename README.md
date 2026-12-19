@@ -18,7 +18,7 @@
 
 <br/>
 
-[Features](#-core-capabilities) · [Architecture](#-system-architecture) · [Showcase](#-product-showcase) · [Installation](#-getting-started)
+Features · Architecture · Showcase · Installation
 
 </div>
 
@@ -47,7 +47,7 @@ The information may be available, but understanding its consequences is another 
 ### Existing solutions and their limitations
 
 | Category | What it addresses | Remaining challenge |
-|---|---|---|
+|:---|:---|:---|
 | Terms & Privacy Analysis | Legal text and privacy disclosures | Limited insight into live interface behaviour |
 | Contract Analysis | Contractual and document risks | Often designed for professional workflows |
 | Shopping Optimisation | Price comparisons and savings | Doesn't explain privacy or deceptive design |
@@ -73,7 +73,7 @@ Instead of relying on a single source of information, DarkShield combines four p
 <div align="center">
 
 | 📄 DOCUMENTS | 👁️ INTERFACE | 🧭 INTERACTIONS | 💰 CONSEQUENCES |
-|---|---|---|---|
+|:---:|:---:|:---:|:---:|
 | Terms & Privacy | Visual UI | Behavioural Journey | Consumer Impact |
 | What is written? | How is it presented? | What happens? | Why does it matter? |
 
@@ -120,7 +120,6 @@ Examine privacy disclosures to identify relevant information practices.
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
@@ -148,7 +147,6 @@ Observe relevant interaction sequences to identify potentially obstructive exper
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
@@ -175,7 +173,6 @@ Make technical findings understandable.
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
@@ -207,7 +204,7 @@ Help users review previous observations.
 ### Additional decision-support features
 
 | Feature | Purpose |
-|---|---|
+|:---|:---|
 | Decision Snapshot | Summarises important findings before continuing |
 | What Happens If I Continue? | Explains potential consequences based on detected evidence |
 | Personal Decision Mode | Presents findings in a decision-oriented way |
@@ -325,7 +322,7 @@ DarkShield uses different computational approaches because website text, visual 
 The text-classification pipeline converts website text into numerical features and uses a calibrated LinearSVC classifier to identify relevant patterns.
 
 | Evaluation Metric | V3 Result |
-|---|---:|
+|:---|---:|
 | Accuracy | 95.63% |
 | Precision | 94.96% |
 | Recall | 97.06% |
@@ -378,7 +375,7 @@ DarkShield uses different datasets for different analysis tasks.
 </div>
 
 | Data Source | Application |
-|---|---|
+|:---|:---|
 | Terms and Conditions datasets | Contract and subscription analysis |
 | Privacy policy datasets | Privacy disclosure analysis |
 | Dark-pattern research datasets | Pattern taxonomy and examples |
@@ -446,7 +443,7 @@ flowchart TB
 ## ◈ 09 — TECHNOLOGY STACK
 
 | Layer | Technologies |
-|---|---|
+|:---|:---|
 | Browser Extension | JavaScript, HTML5, CSS3, Browser Extension APIs |
 | Backend | Python, FastAPI / configured API services |
 | Text Intelligence | Scikit-learn, TF-IDF, LinearSVC |
@@ -506,7 +503,7 @@ Open a supported website, launch DarkShield and use the available analysis featu
 ## ◈ 11 — WHAT MAKES DARKSHIELD DIFFERENT?
 
 | Traditional Approach | DarkShield's Approach |
-|---|---|
+|:---|:---|
 | Analyze only document text | Analyze multiple website signals |
 | Report a detected pattern | Explain the evidence behind it |
 | Show a risk label | Explain possible consumer consequences |
